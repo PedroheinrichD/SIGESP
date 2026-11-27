@@ -88,13 +88,6 @@ Entre as possibilidades de evolução estão:
 
 A solução também apresenta potencial de comercialização no modelo **Software as a Service (SaaS)**, com implantação modular e contratação recorrente.
 
-## Tecnologias utilizadas
-
-*Adicionar as tecnologias e ferramentas efetivamente utilizadas no desenvolvimento.*
-
-## Como executar o projeto
-
-*Adicionar instruções de instalação, configuração das variáveis de ambiente e execução local.*
 
 ## Demonstração
 
